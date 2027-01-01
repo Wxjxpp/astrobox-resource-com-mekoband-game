@@ -37,9 +37,19 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "2.4.0",
-      "file_name": "downloads/com.mekoband.game.release.2.4.0.rpk",
-      "versionCode": 6
+      "version": "2.6.0",
+      "file_name": "downloads/com.mekoband.game.release.2.6.0.rpk",
+      "versionCode": 8,
+      "updatelogs": [
+        {
+          "version": "2.6.0",
+          "content": "优化整体流畅度\n统一视觉风格\n吃了一口柑橘，好酸"
+        },
+        {
+          "version": "2.5.0",
+          "content": "新增工坊，现在你可以自由创作了\n优化整体流畅度"
+        }
+      ]
     }
   },
   "ext": {
