@@ -3,7 +3,7 @@
     "id": "com.mekoband.game",
     "restype": "quick_app",
     "name": "机械迷宫",
-    "description": "嘿！很高兴认识你\n动动你的手指\n点点这里，滑滑那里\n完成闯关吧！\n\n本游戏内置30个官方关卡\n当然了，你也可以发挥你的聪明才智，在**工坊**里创建自己独一无二的关卡\n\n本应用已接入KernSDK，安装应用前，确保你已启用Kern插件",
+    "description": "嘿！很高兴认识你\n动动你的手指\n点点这里，滑滑那里\n完成闯关吧！\n\n发挥你的聪明才智，在工坊里大放异彩，创建独属于你的关卡\n\nTips:本快应用已接入KernSDK，请确保你已启用Kern插件\n为防止过度卡顿，工坊最多允许放置80个方块",
     "preview": [
       "media/promo-3.png",
       "media/promo-2.png",
@@ -37,9 +37,9 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "2.5.0",
-      "file_name": "downloads/com.mekoband.game.release.2.5.0.rpk",
-      "versionCode": 7
+      "version": "2.4.0",
+      "file_name": "downloads/com.mekoband.game.release.2.4.0.rpk",
+      "versionCode": 6
     }
   },
   "ext": {
