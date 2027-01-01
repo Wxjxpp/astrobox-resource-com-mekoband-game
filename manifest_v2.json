@@ -1,0 +1,53 @@
+{
+  "item": {
+    "id": "com.mekoband.game",
+    "restype": "quick_app",
+    "name": "机械迷宫",
+    "description": "",
+    "preview": [
+      "media/promo-3.png",
+      "media/promo-2.png",
+      "media/promo-1.png"
+    ],
+    "icon": "media/ResizedImage_2027-01-01_19-13-14_6556[1].png",
+    "cover": "media/封面.png",
+    "author": [
+      {
+        "name": "Wxjxpp",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "作者博客",
+      "url": "https://www.wxjxpp.online",
+      "icon": "Link"
+    },
+    {
+      "title": "Wxjxpp",
+      "url": "https://github.com/Wxjxpp",
+      "icon": "GithubLogo"
+    }
+  ],
+  "downloads": {
+    "xmb9p": {
+      "version": "2.4.0",
+      "file_name": "downloads/com.mekoband.game.release.2.4.0.rpk"
+    }
+  },
+  "ext": {
+    "bundledResources": {
+      "required": [
+        {
+          "type": "resource",
+          "id": "kern"
+        },
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        }
+      ]
+    }
+  }
+}
