@@ -22,19 +22,19 @@
     {
       "title": "作者博客",
       "url": "https://www.wxjxpp.online",
-      "icon": "Link"
+      "icon": "link"
     },
     {
       "title": "Wxjxpp",
       "url": "https://github.com/Wxjxpp",
-      "icon": "GithubLogo"
+      "icon": "github-logo"
     }
   ],
   "downloads": {
     "xmb9p": {
       "version": "2.4.0",
-      "versionCode": 6,
-      "file_name": "downloads/com.mekoband.game.release.2.4.0.rpk"
+      "file_name": "downloads/com.mekoband.game.release.2.4.0.rpk",
+      "versionCode": 6
     }
   },
   "ext": {
