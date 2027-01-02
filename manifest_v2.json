@@ -3,11 +3,13 @@
     "id": "com.mekoband.game",
     "restype": "quick_app",
     "name": "机械迷宫",
-    "description": "嘿！很高兴认识你\n动动你的手指\n点点这里，滑滑那里\n完成闯关吧！\n\n发挥你的聪明才智，在工坊里大放异彩，创建独属于你的关卡\n\nTips:本快应用已接入KernSDK，请确保你已启用Kern插件\n为防止过度卡顿，工坊最多允许放置80个方块",
+    "description": "嘿！很高兴认识你\n动动你的手指\n点点这里，滑滑那里\n完成闯关吧！\n\n发挥你的聪明才智，在工坊里大放异彩，创建独属于你的关卡\n2.7.0更新日志：适配更多机型\n\nTips:本快应用已接入KernSDK，请确保你已启用Kern插件\n为防止过度卡顿，工坊最多允许放置80个方块\n不支持Canopus模块的设备使用的是兼容包，流畅度和体验不如支持的设备",
     "preview": [
       "media/promo-3.png",
       "media/promo-2.png",
-      "media/promo-1.png"
+      "media/promo-1.png",
+      "media/多设备长条方块一览.png",
+      "media/多设备圆表方块一览.png"
     ],
     "icon": "media/ResizedImage_2027-01-01_19-13-14_6556[1].png",
     "cover": "media/封面.png",
@@ -37,9 +39,9 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "2.6.0",
-      "file_name": "downloads/com.mekoband.game.release.2.6.0.rpk",
-      "versionCode": 8,
+      "version": "2.7.0",
+      "file_name": "downloads/3Dcom.mekoband.game.release.2.7.0 (1).rpk",
+      "versionCode": 9,
       "updatelogs": [
         {
           "version": "2.6.0",
@@ -50,18 +52,83 @@
           "content": "新增工坊，现在你可以自由创作了\n优化整体流畅度"
         }
       ]
+    },
+    "xmrw5": {
+      "version": "2.7.0",
+      "file_name": "downloads/兼容com.mekoband.game.release.2.7.0-watch.rpk",
+      "versionCode": 9
+    },
+    "xmrw5xring": {
+      "version": "2.7.0",
+      "file_name": "downloads/兼容com.mekoband.game.release.2.7.0-watch.rpk",
+      "versionCode": 9
+    },
+    "xmb10": {
+      "version": "2.7.0",
+      "file_name": "downloads/3Dcom.mekoband.game.release.2.7.0 (1).rpk",
+      "versionCode": 9
+    },
+    "xmb10nfc": {
+      "version": "2.7.0",
+      "file_name": "downloads/3Dcom.mekoband.game.release.2.7.0 (1).rpk",
+      "versionCode": 9
+    },
+    "xmb10p": {
+      "version": "2.7.0",
+      "file_name": "downloads/3Dcom.mekoband.game.release.2.7.0 (1).rpk",
+      "versionCode": 9
+    },
+    "xmb11": {
+      "version": "2.7.0",
+      "file_name": "downloads/3Dcom.mekoband.game.release.2.7.0 (1).rpk",
+      "versionCode": 9
+    },
+    "xmb11nfc": {
+      "version": "2.7.0",
+      "file_name": "downloads/3Dcom.mekoband.game.release.2.7.0 (1).rpk",
+      "versionCode": 9
+    },
+    "xmrw6": {
+      "version": "2.7.0",
+      "file_name": "downloads/3Dcom.mekoband.game.release.2.7.0 (1).rpk",
+      "versionCode": 9
+    },
+    "xmws5": {
+      "version": "2.7.0",
+      "file_name": "downloads/兼容com.mekoband.game.release.2.7.0-watch.rpk",
+      "versionCode": 9
+    },
+    "xmws4": {
+      "version": "2.7.0",
+      "file_name": "downloads/兼容com.mekoband.game.release.2.7.0-watch.rpk",
+      "versionCode": 9
+    },
+    "xmws441": {
+      "version": "2.7.0",
+      "file_name": "downloads/兼容com.mekoband.game.release.2.7.0-watch.rpk",
+      "versionCode": 9
+    },
+    "xmws541": {
+      "version": "2.7.0",
+      "file_name": "downloads/兼容com.mekoband.game.release.2.7.0-watch.rpk",
+      "versionCode": 9
+    },
+    "xmws4xring": {
+      "version": "2.7.0",
+      "file_name": "downloads/兼容com.mekoband.game.release.2.7.0-watch.rpk",
+      "versionCode": 9
     }
   },
   "ext": {
     "bundledResources": {
-      "required": [
-        {
-          "type": "resource",
-          "id": "kern"
-        },
+      "recommended": [
         {
           "type": "resource",
           "id": "canopus_manager"
+        },
+        {
+          "type": "resource",
+          "id": "kern"
         }
       ]
     }
